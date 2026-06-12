@@ -1,7 +1,7 @@
 from feature_extractor import extract_features
 from recommender import recommend
 
-query_image = "dataset/fashion_50/img_0.jpg"
+query_image =  "dataset/fashion_50/10050.jpg"
 
 query_feature = extract_features(query_image)
 

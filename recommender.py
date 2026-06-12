@@ -16,7 +16,8 @@ def recommend(query_feature, top_n=5):
 
     recommended = []
 
-    for idx in indices[:top_n]:
+    # Skip first result (same image)
+    for idx in indices[1:top_n+1]:
         recommended.append(
             (filenames[idx], similarities[idx])
         )
